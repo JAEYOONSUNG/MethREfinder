@@ -69,5 +69,13 @@ run_MethREfinder(target_seq = "CCWGG", mod_type = "5mC", window_sizes = c(4,5,6)
 - **Reduces trial-and-error in enzyme selection for molecular cloning and epigenetics.**
 - **Integrates REBASE methylation sensitivity data directly into your sequence analysis pipeline.**
 
+## Citation
+If you use this piepline, please cite:
+```
+[DNMB] DNMB: Programmable domestication of thermophilic bacteria through removal of non-canonical defense systems.
+			 Sung, J.Y., Lee, M.H., Park, J.S., Kim, H.B., Ganbat, D., Kim, D.G., Cho, H.W., Suh, M.K., Lee, J.S., Lee, S.J., Kim, S.B.*, and Lee, D.W.*.
+			 *bioRxiv* 2026.03.21.173436. (2026)  
+```
+
 ## License
 **MIT License**

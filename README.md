@@ -64,6 +64,14 @@ run_MethREfinder(target_seq = "CGAANNNNNNNTARC", mod_type = "6mA", window_sizes 
 run_MethREfinder(target_seq = "CCWGG", mod_type = "5mC", window_sizes = c(4,5,6), direction = "forward", mod_position = 2)
 ```
 
+### Tested environment, install time and demo
+
+- **Tested on:** macOS 27.2 on an Apple M5 Pro (15 cores, 48 GB RAM), R 4.6.1, MethREfinder 1.0.0.
+- **Typical install time:** under 1 minute with `devtools::install_github("JAEYOONSUNG/MethREfinder")`.
+- **Demo:** the two Quick start calls above; no input file is needed (REBASE data are downloaded by the function, so an internet connection is required).
+- **Expected output:** a list with the REBASE methylation table (`methylation_table`), the sequence windows (`windows`) and the matching methylation-sensitive enzymes (`matched_enzymes`).
+- **Expected run time:** about 20 seconds to 1 minute, depending on the REBASE download.
+
 ### Advantages
 - **Facilitates the selection of restriction enzymes for DNA samples with potential methylation modifications.**
 - **Reduces trial-and-error in enzyme selection for molecular cloning and epigenetics.**
